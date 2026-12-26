@@ -11,9 +11,8 @@ du'as with reminders, daily Ramadan quiz, and a contact form.
 
 ## Status
 
-This code was written without access to a Flutter SDK. It has **not been
-compiled, analyzed or run yet**. Do the setup below first and fix anything the
-analyzer reports before building on top of it.
+CI runs `flutter analyze`, `flutter test` and the content check on every push.
+The app has **not been built for Android or iOS, or run on a device**.
 
 ## Setup
 
