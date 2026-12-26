@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "ramadan": {
+    "hijriYear": 1448,
+    "startDate": "2027-02-08",
+    "confirmed": false,
+    "days": 30
+  },
+  "bundles": {}
+}

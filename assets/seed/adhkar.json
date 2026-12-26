@@ -1,0 +1,404 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "ramadan-iftar",
+      "category": "ramadan",
+      "prayers": [],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "عند الإفطار",
+      "textAr": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+      "repeat": 1,
+      "source": "سنن أبي داود 2357",
+      "review": null
+    },
+    {
+      "id": "ramadan-laylat-al-qadr",
+      "category": "ramadan",
+      "prayers": [],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "ليلة القدر",
+      "textAr": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "repeat": 1,
+      "source": "سنن ابن ماجه 3850",
+      "review": null
+    },
+    {
+      "id": "ramadan-host",
+      "category": "ramadan",
+      "prayers": [],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "لمن أفطرت عنده",
+      "textAr": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ وَأَكَلَ طَعَامَكُمُ الْأَبْرَارُ وَصَلَّتْ عَلَيْكُمُ الْمَلَائِكَةُ",
+      "repeat": 1,
+      "source": "سنن أبي داود 3854",
+      "review": null
+    },
+    {
+      "id": "ramadan-call-on-me",
+      "category": "ramadan",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "وعد الإجابة",
+      "textAr": "ادْعُونِي أَسْتَجِبْ لَكُمْ",
+      "repeat": 1,
+      "source": "سورة غافر 60",
+      "review": null
+    },
+    {
+      "id": "after-salah-istighfar",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "الاستغفار",
+      "textAr": "أَسْتَغْفِرُ اللَّهَ",
+      "repeat": 3,
+      "source": "صحيح مسلم 591",
+      "review": null
+    },
+    {
+      "id": "after-salah-salam",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "بعد السلام",
+      "textAr": "اللَّهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "repeat": 1,
+      "source": "صحيح مسلم 591",
+      "review": null
+    },
+    {
+      "id": "after-salah-help-me",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "طلب العون على العبادة",
+      "textAr": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+      "repeat": 1,
+      "source": "سنن أبي داود 1522",
+      "review": null
+    },
+    {
+      "id": "after-salah-tasbih",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "التسبيح",
+      "textAr": "سُبْحَانَ اللَّهِ",
+      "repeat": 33,
+      "source": "صحيح مسلم 597",
+      "review": null
+    },
+    {
+      "id": "after-salah-tahmid",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "التحميد",
+      "textAr": "الْحَمْدُ لِلَّهِ",
+      "repeat": 33,
+      "source": "صحيح مسلم 597",
+      "review": null
+    },
+    {
+      "id": "after-salah-takbir",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "التكبير",
+      "textAr": "اللَّهُ أَكْبَرُ",
+      "repeat": 33,
+      "source": "صحيح مسلم 597",
+      "review": null
+    },
+    {
+      "id": "after-salah-tahlil",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "تمام المئة",
+      "textAr": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "repeat": 1,
+      "source": "صحيح مسلم 597",
+      "review": null
+    },
+    {
+      "id": "after-fajr-knowledge",
+      "category": "after_salah",
+      "prayers": [
+        "fajr"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "بعد صلاة الفجر",
+      "textAr": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا وَرِزْقًا طَيِّبًا وَعَمَلًا مُتَقَبَّلًا",
+      "repeat": 1,
+      "source": "سنن ابن ماجه 925",
+      "review": null
+    },
+    {
+      "id": "after-fajr-tahlil",
+      "category": "after_salah",
+      "prayers": [
+        "fajr"
+      ],
+      "traditions": [
+        "sunni"
+      ],
+      "titleAr": "التهليل بعد الفجر",
+      "textAr": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "repeat": 10,
+      "source": "سنن الترمذي 3474",
+      "review": null
+    },
+    {
+      "id": "jafari-takbir",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "jafari"
+      ],
+      "titleAr": "تسبيح الزهراء: التكبير",
+      "textAr": "اللَّهُ أَكْبَرُ",
+      "repeat": 34,
+      "source": "تسبيح السيدة الزهراء عليها السلام، يحدّد المراجع المصدر والرقم",
+      "review": null
+    },
+    {
+      "id": "jafari-tahmid",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "jafari"
+      ],
+      "titleAr": "تسبيح الزهراء: التحميد",
+      "textAr": "الْحَمْدُ لِلَّهِ",
+      "repeat": 33,
+      "source": "تسبيح السيدة الزهراء عليها السلام، يحدّد المراجع المصدر والرقم",
+      "review": null
+    },
+    {
+      "id": "jafari-tasbih",
+      "category": "after_salah",
+      "prayers": [
+        "fajr",
+        "dhuhr",
+        "asr",
+        "maghrib",
+        "isha"
+      ],
+      "traditions": [
+        "jafari"
+      ],
+      "titleAr": "تسبيح الزهراء: التسبيح",
+      "textAr": "سُبْحَانَ اللَّهِ",
+      "repeat": 33,
+      "source": "تسبيح السيدة الزهراء عليها السلام، يحدّد المراجع المصدر والرقم",
+      "review": null
+    },
+    {
+      "id": "quran-2-201",
+      "category": "quran",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "خير الدنيا والآخرة",
+      "textAr": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "repeat": 1,
+      "source": "سورة البقرة 201",
+      "review": null
+    },
+    {
+      "id": "quran-3-8",
+      "category": "quran",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "الثبات على الهداية",
+      "textAr": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً ۚ إِنَّكَ أَنْتَ الْوَهَّابُ",
+      "repeat": 1,
+      "source": "سورة آل عمران 8",
+      "review": null
+    },
+    {
+      "id": "quran-20-114",
+      "category": "quran",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "زيادة العلم",
+      "textAr": "رَبِّ زِدْنِي عِلْمًا",
+      "repeat": 1,
+      "source": "سورة طه 114",
+      "review": null
+    },
+    {
+      "id": "quran-25-74",
+      "category": "quran",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "للأسرة",
+      "textAr": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "repeat": 1,
+      "source": "سورة الفرقان 74",
+      "review": null
+    },
+    {
+      "id": "quran-14-40",
+      "category": "quran",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "إقامة الصلاة",
+      "textAr": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي ۚ رَبَّنَا وَتَقَبَّلْ دُعَاءِ",
+      "repeat": 1,
+      "source": "سورة إبراهيم 40",
+      "review": null
+    },
+    {
+      "id": "quran-7-23",
+      "category": "quran",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "التوبة",
+      "textAr": "رَبَّنَا ظَلَمْنَا أَنْفُسَنَا وَإِنْ لَمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+      "repeat": 1,
+      "source": "سورة الأعراف 23",
+      "review": null
+    },
+    {
+      "id": "quran-21-87",
+      "category": "quran",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "دعاء يونس",
+      "textAr": "لَا إِلَٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
+      "repeat": 1,
+      "source": "سورة الأنبياء 87",
+      "review": null
+    },
+    {
+      "id": "general-parents",
+      "category": "general",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "للوالدين",
+      "textAr": "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+      "repeat": 1,
+      "source": "سورة الإسراء 24",
+      "review": null
+    },
+    {
+      "id": "general-ease",
+      "category": "general",
+      "prayers": [],
+      "traditions": [
+        "sunni",
+        "jafari"
+      ],
+      "titleAr": "شرح الصدر وتيسير الأمر",
+      "textAr": "رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي",
+      "repeat": 1,
+      "source": "سورة طه 25-26",
+      "review": null
+    }
+  ]
+}
