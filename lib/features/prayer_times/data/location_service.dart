@@ -38,7 +38,7 @@ class LocationService {
           timeLimit: Duration(seconds: 15),
         ),
       );
-      return _toPlace(position);
+      return await _toPlace(position);
     } on Exception {
       final last = await Geolocator.getLastKnownPosition();
       if (last == null) {
@@ -65,7 +65,7 @@ class LocationService {
                   last.longitude,
                 ) >
                 _movedMeters) {
-          return _toPlace(last);
+          return await _toPlace(last);
         }
       }
       final zone = await _deviceTimeZone();
