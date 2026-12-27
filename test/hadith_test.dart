@@ -24,7 +24,7 @@ void main() {
     ).items;
     final linked = [
       for (final item in items)
-        if (item.hadithId case final id?) id,
+        ?item.hadithId,
     ];
 
     expect(linked, hasLength(12));
