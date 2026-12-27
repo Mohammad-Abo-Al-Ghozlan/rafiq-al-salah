@@ -5,6 +5,7 @@ import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:ramadan_app/features/content/domain/content_models.dart';
 import 'package:ramadan_app/core/ramadan_calendar.dart';
 import 'package:ramadan_app/features/content/data/content_repository.dart';
 import 'package:ramadan_app/features/content/data/content_sync.dart';
@@ -30,6 +31,36 @@ String _bundle(int version, List<Map<String, Object?>> items) =>
     jsonEncode({'version': version, 'items': items});
 
 void main() {
+  group('source link', () {
+    DhikrItem parse(String source, String? url) => DhikrItem.fromJson({
+      'id': 'x',
+      'category': 'general',
+      'prayers': <String>[],
+      'traditions': ['sunni'],
+      'titleAr': 't',
+      'textAr': 't',
+      'repeat': 1,
+      'source': source,
+      'sourceUrl': ?url,
+    });
+
+    test('is kept when it is an https link', () {
+      const url = 'https://islamhouse.com/ar/books/2842277/';
+      expect(parse('Source: IslamHouse.com', url).sourceUrl, url);
+    });
+
+    test('is required for IslamHouse', () {
+      expect(
+        () => parse('Source: IslamHouse.com', null),
+        throwsFormatException,
+      );
+    });
+
+    test('must use https', () {
+      expect(() => parse('s', 'http://example.com'), throwsFormatException);
+    });
+  });
+
   group('bundled content', () {
     test('adhkar are valid and every prayer has some', () {
       final bundle = ContentParser.adhkar(

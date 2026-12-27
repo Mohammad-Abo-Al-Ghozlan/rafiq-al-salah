@@ -74,6 +74,44 @@ class DuaText extends StatelessWidget {
   );
 }
 
+/// Where a religious text comes from, written under the text itself.
+class SourceLine extends StatelessWidget {
+  const SourceLine(
+    this.source, {
+    required this.style,
+    this.url,
+    this.centered = false,
+    super.key,
+  });
+
+  final String source;
+  final String? url;
+  final TextStyle? style;
+  final bool centered;
+
+  @override
+  Widget build(BuildContext context) {
+    final align = centered ? TextAlign.center : null;
+    final link = url;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: centered
+          ? CrossAxisAlignment.center
+          : CrossAxisAlignment.start,
+      children: [
+        Text(source, textAlign: align, style: style),
+        if (link != null)
+          Text(
+            link,
+            textDirection: TextDirection.ltr,
+            textAlign: align,
+            style: style,
+          ),
+      ],
+    );
+  }
+}
+
 /// A short message with an optional action, for permissions and hints.
 class NoticeBanner extends StatelessWidget {
   const NoticeBanner({

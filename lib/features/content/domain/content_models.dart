@@ -48,6 +48,7 @@ class DhikrItem {
     required this.repeat,
     required this.source,
     required this.review,
+    this.sourceUrl,
   });
 
   factory DhikrItem.fromJson(Map<String, dynamic> json) {
@@ -68,6 +69,12 @@ class DhikrItem {
     if (repeat is! int || repeat < 1 || repeat > 1000) {
       throw FormatException('$id: repeat must be 1 to 1000');
     }
+    final source = _string(json, 'source');
+    final sourceUrl = _httpsLink(json, 'sourceUrl');
+    // IslamHouse allows use of a book only with the link of its page.
+    if (source.contains('IslamHouse.com') && sourceUrl == null) {
+      throw FormatException('$id: an IslamHouse source needs "sourceUrl"');
+    }
     return DhikrItem(
       id: id,
       category: category,
@@ -76,7 +83,8 @@ class DhikrItem {
       title: _string(json, 'titleAr'),
       text: _string(json, 'textAr'),
       repeat: repeat,
-      source: _string(json, 'source'),
+      source: source,
+      sourceUrl: sourceUrl,
       review: Review.tryParse(json['review']),
     );
   }
@@ -89,6 +97,9 @@ class DhikrItem {
   final String text;
   final int repeat;
   final String source;
+
+  /// The page the text was taken from, when its publisher asks for a link.
+  final String? sourceUrl;
   final Review? review;
 }
 
@@ -186,6 +197,18 @@ String _string(Map<String, dynamic> json, String key) {
   final value = json[key];
   if (value is String && value.trim().isNotEmpty) return value;
   throw FormatException('${json['id']}: "$key" is missing');
+}
+
+String? _httpsLink(Map<String, dynamic> json, String key) {
+  final value = json[key];
+  if (value == null) return null;
+  if (value is String) {
+    final uri = Uri.tryParse(value);
+    if (uri != null && uri.isScheme('https') && uri.host.isNotEmpty) {
+      return value;
+    }
+  }
+  throw FormatException('${json['id']}: "$key" must be an https link');
 }
 
 List<Object?> _list(Map<String, dynamic> json, String key) {
