@@ -337,7 +337,11 @@ class _DuaCard extends ConsumerWidget {
           ),
         ),
         DuaText(item.text, size: 22),
-        Text(item.source, style: context.type.labelSmall),
+        SourceLine(
+          item.source,
+          url: item.sourceUrl,
+          style: context.type.labelSmall,
+        ),
       ],
     ),
   );

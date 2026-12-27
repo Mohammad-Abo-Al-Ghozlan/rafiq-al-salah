@@ -34,6 +34,8 @@ and no fee. Keep the original email: this file is only a summary.
 
 ## Rules for this code base
 
+- A dua item keeps the line in `source` and the page link in `sourceUrl`. The
+  content check rejects an IslamHouse source without a link.
 - Import text from the published file or API response. Never type, trim,
   re-vocalize or "fix" it by hand.
 - A dua cut out of a longer hadith is a change. Take dua wording from the book's

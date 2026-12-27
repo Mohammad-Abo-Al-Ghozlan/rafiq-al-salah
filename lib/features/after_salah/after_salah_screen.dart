@@ -266,7 +266,12 @@ class _Counter extends ConsumerWidget {
                         ),
                       ),
                       const SizedBox(height: Space.xl),
-                      Text(item.source, style: context.type.labelSmall),
+                      SourceLine(
+                        item.source,
+                        url: item.sourceUrl,
+                        centered: true,
+                        style: context.type.labelSmall,
+                      ),
                       const SizedBox(height: Space.xs),
                       Text(
                         'المس في أي مكان للعدّ',

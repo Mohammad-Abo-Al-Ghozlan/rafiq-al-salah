@@ -102,10 +102,11 @@ class _DhikrCard extends StatelessWidget {
           ),
           DuaText(item.text, size: textSize),
           const SizedBox(height: Space.s),
-          Text(
+          SourceLine(
             item.review == null
                 ? '${item.source} · بانتظار المراجعة'
                 : item.source,
+            url: item.sourceUrl,
             style: context.type.bodySmall,
           ),
         ],
