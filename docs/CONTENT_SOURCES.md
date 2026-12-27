@@ -1,6 +1,7 @@
 # Content sources and permission
 
-**Status: permission received, no content from these sources is in the app yet.**
+**Status: 8 HadeethEnc hadiths are in the app (Arabic v1.9.0, copied by
+`tool/import_hadeethenc.py`). Nothing from QuranEnc or IslamHouse yet.**
 
 Permission was given by email on 2026-12-27 to Mohammad Abo Al Ghozlan by
 Abdullah Radman, IslamHouse.com team, Islamic Content Service Association in
@@ -43,3 +44,14 @@ and no fee. Keep the original email: this file is only a summary.
 - These sources do not cover the Ja'fari items. Do not label those with them.
 - Permission does not replace review: `review` stays `null` until a named
   reviewer approves the item.
+
+## Errors to report to them
+
+Shown unchanged in the app until HadeethEnc corrects them and we re-import.
+
+| Hadith | Published text | Looks like it should be |
+| --- | --- | --- |
+| 3518 | `أَنَّ رَسُولَ صَلَّى عَلَيْهِ وَسَلَّمَ` | the word `الله` is missing after `رَسُولَ` |
+| 10948 | `فَتْلِكَ` | `فَتِلْكَ` |
+
+- [ ] Reported to radman@islamhouse.com
