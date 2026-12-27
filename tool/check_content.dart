@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:ramadan_app/features/content/domain/content_parser.dart';
+import 'package:ramadan_app/features/hadith/hadith.dart';
 
 /// Validates the bundled content.
 ///
@@ -21,10 +22,20 @@ void main(List<String> arguments) {
     }
   }
 
+  var hadiths = <String>{};
   check(
-    'adhkar.json',
-    (source) => ContentParser.adhkar(source, requireReview: release),
+    'hadiths.json',
+    (source) => hadiths = parseHadiths(source).keys.toSet(),
   );
+  check('adhkar.json', (source) {
+    final bundle = ContentParser.adhkar(source, requireReview: release);
+    for (final item in bundle.items) {
+      final id = item.hadithId;
+      if (id != null && !hadiths.contains(id)) {
+        throw FormatException('${item.id}: unknown hadithId $id');
+      }
+    }
+  });
   check(
     'quiz.json',
     (source) => ContentParser.quiz(source, requireReview: release),

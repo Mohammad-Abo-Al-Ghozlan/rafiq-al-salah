@@ -49,6 +49,7 @@ class DhikrItem {
     required this.source,
     required this.review,
     this.sourceUrl,
+    this.hadithId,
   });
 
   factory DhikrItem.fromJson(Map<String, dynamic> json) {
@@ -75,6 +76,10 @@ class DhikrItem {
     if (source.contains('IslamHouse.com') && sourceUrl == null) {
       throw FormatException('$id: an IslamHouse source needs "sourceUrl"');
     }
+    final Object? hadithId = json['hadithId'];
+    if (hadithId != null && hadithId is! String) {
+      throw FormatException('$id: "hadithId" must be a string');
+    }
     return DhikrItem(
       id: id,
       category: category,
@@ -85,6 +90,7 @@ class DhikrItem {
       repeat: repeat,
       source: source,
       sourceUrl: sourceUrl,
+      hadithId: hadithId as String?,
       review: Review.tryParse(json['review']),
     );
   }
@@ -100,6 +106,9 @@ class DhikrItem {
 
   /// The page the text was taken from, when its publisher asks for a link.
   final String? sourceUrl;
+
+  /// The HadeethEnc hadith that mentions this text, if one is bundled.
+  final String? hadithId;
   final Review? review;
 }
 

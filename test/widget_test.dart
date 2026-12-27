@@ -11,6 +11,9 @@ import 'package:ramadan_app/features/contact/contact_message.dart';
 import 'package:ramadan_app/features/contact/contact_outbox.dart';
 import 'package:ramadan_app/features/content/domain/content_models.dart';
 import 'package:ramadan_app/features/content/domain/content_parser.dart';
+import 'package:ramadan_app/features/hadith/hadith.dart';
+import 'package:ramadan_app/features/hadith/hadith_providers.dart';
+import 'package:ramadan_app/features/hadith/hadith_screen.dart';
 import 'package:ramadan_app/features/my_duas/my_dua.dart';
 import 'package:ramadan_app/features/my_duas/my_duas_repository.dart';
 import 'package:ramadan_app/features/prayer_times/domain/prayer.dart';
@@ -58,6 +61,9 @@ void main() {
           contactOutboxProvider.overrideWithValue(_FakeOutbox()),
           notificationGatewayProvider.overrideWithValue(_FakeGateway()),
           appVersionProvider.overrideWithValue('1.0.0'),
+          hadithsProvider.overrideWith(
+            (ref) async => parseHadiths(seed('hadiths.json')),
+          ),
           // Ramadan day 5, 14:00 in Beirut: after Dhuhr, before Asr.
           clockProvider.overrideWithValue(() => DateTime.utc(2027, 2, 12, 12)),
         ],
@@ -126,6 +132,20 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('© 2027 Mo.Ghoz'), findsOneWidget);
+  });
+
+  testWidgets('a dua opens its hadith with the source', (tester) async {
+    await pumpApp(tester, const AppSettings(onboarded: true));
+    await tester.tap(find.text(S.adhkar).last);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text(HadithScreen.title).first);
+    await tester.pumpAndSettle();
+    await tester.scrollUntilVisible(
+      find.text(Hadith.source),
+      200,
+      scrollable: find.byType(Scrollable).last,
+    );
+    expect(find.text(Hadith.source), findsOneWidget);
   });
 
   testWidgets('the quiz accepts one answer and explains it', (tester) async {

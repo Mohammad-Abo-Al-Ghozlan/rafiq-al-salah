@@ -7,6 +7,8 @@ import '../../app/strings.dart';
 import '../../app/theme.dart';
 import '../../shared/widgets.dart';
 import '../content/domain/content_models.dart';
+import '../hadith/hadith_providers.dart';
+import '../hadith/hadith_screen.dart';
 
 class AdhkarScreen extends ConsumerStatefulWidget {
   const AdhkarScreen({super.key});
@@ -81,36 +83,55 @@ class _AdhkarScreenState extends ConsumerState<AdhkarScreen> {
   }
 }
 
-class _DhikrCard extends StatelessWidget {
+class _DhikrCard extends ConsumerWidget {
   const _DhikrCard({required this.item, required this.textSize});
 
   final DhikrItem item;
   final double textSize;
 
   @override
-  Widget build(BuildContext context) => MergeSemantics(
-    child: AppCard(
+  Widget build(BuildContext context, WidgetRef ref) {
+    final hadith = ref.watch(hadithsProvider).value?[item.hadithId];
+    return AppCard(
       padding: const EdgeInsets.all(20),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            item.repeat > 1 ? '${item.title} · ${item.repeat} مرة' : item.title,
-            style: context.type.bodySmall?.copyWith(
-              color: context.colors.accent,
+          MergeSemantics(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Text(
+                  item.repeat > 1
+                      ? '${item.title} · ${item.repeat} مرة'
+                      : item.title,
+                  style: context.type.bodySmall?.copyWith(
+                    color: context.colors.accent,
+                  ),
+                ),
+                DuaText(item.text, size: textSize),
+                const SizedBox(height: Space.s),
+                SourceLine(
+                  item.review == null
+                      ? '${item.source} · بانتظار المراجعة'
+                      : item.source,
+                  url: item.sourceUrl,
+                  style: context.type.bodySmall,
+                ),
+              ],
             ),
           ),
-          DuaText(item.text, size: textSize),
-          const SizedBox(height: Space.s),
-          SourceLine(
-            item.review == null
-                ? '${item.source} · بانتظار المراجعة'
-                : item.source,
-            url: item.sourceUrl,
-            style: context.type.bodySmall,
-          ),
+          if (hadith != null)
+            Align(
+              alignment: AlignmentDirectional.centerStart,
+              child: TextButton(
+                onPressed: () =>
+                    Navigator.of(context).push(HadithScreen.route(hadith)),
+                child: const Text(HadithScreen.title),
+              ),
+            ),
         ],
       ),
-    ),
-  );
+    );
+  }
 }
